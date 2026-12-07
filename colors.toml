@@ -19,6 +19,10 @@ hyprland_inactive_border = "rgba(584e51aa)"
 active_border_color = "#d6d3de"
 active_tab_background = "#a5a0b6"
 
+# App icons: handles, tabs and marks in the theme's lavender. Left to itself
+# Omarchy picks the most vivid colour, which is the terminal red.
+icon_mark = "#a5a0b6"
+
 red = "#c38b7b"
 yellow = "#6B5E73"
 green = "#87a9b0"
