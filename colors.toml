@@ -1,8 +1,8 @@
 mode = "dark"
 
 accent = "#FAFCFB"
-selection = "#584e51"
-muted = "#584e51"
+selection = "#525051"
+muted = "#525051"
 
 background = "#0c0b0c"
 dark_background = "#090809"
@@ -10,12 +10,12 @@ darker_background = "#060606"
 lighter_background = "#0c0b0c"
 
 foreground = "#FAFCFB"
-dark_foreground = "#584e51"
+dark_foreground = "#525051"
 light_foreground = "#cfd3cd"
 bright_foreground = "#e2dddc"
 
 hyprland_active_border = "rgba(8a8588ee) rgba(e2dddcee)"
-hyprland_inactive_border = "rgba(584e51aa)"
+hyprland_inactive_border = "rgba(525051aa)"
 active_border_color = "#d6d3de"
 active_tab_background = "#a5a0b6"
 
@@ -23,14 +23,14 @@ active_tab_background = "#a5a0b6"
 # Omarchy picks the most vivid colour, which is the terminal red.
 icon_mark = "#a5a0b6"
 
-red = "#c38b7b"
+red = "#c0869a"
 yellow = "#6B5E73"
 green = "#87a9b0"
 cyan = "#a5a0b6"
 blue = "#a3a1a2"
 magenta = "#c4d8e2"
 
-bright_red = "#c38b7b"
+bright_red = "#c0869a"
 bright_yellow = "#6B5E73"
 bright_green = "#87a9b0"
 bright_cyan = "#a5a0b6"
